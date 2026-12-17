@@ -36,15 +36,15 @@ Built with **LangChain**, **Groq**, **HuggingFace embeddings**, **Chroma** and *
 
 ## Run it locally
 
-You need Python 3.12 and a free
+You need Python and a free
 API key from
 [Groq](https://console.groq.com).
 
 **1. Clone the repo**
 
 ```bash
-git clone https://github.com/USERNAME/my_first_rag_project.git
-cd youtube_rag_project
+git clone https://github.com/Aaadi18/youtube_rag_chat.git
+cd youtube_rag_chat
 ```
 
 **2. Create a virtual environment**
@@ -82,7 +82,7 @@ streamlit run app.py
 Paste a YouTube link, click
 **Open video**, and ask a question.
 The first run also downloads the
-embedding model (about 90 MB).
+embedding model.
 
 ## Example Questions
 
